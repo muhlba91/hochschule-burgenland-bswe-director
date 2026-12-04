@@ -19,9 +19,11 @@ The WebSocket connection requires a JWT for authentication. Since the frontends 
 ### The Handshake
 
 1. **Client ID & Team Secret:** Every student team/flow agent has a unique `clientID` and a long-lived **Team Secret** provided by the instructor.
+
 2. **API Key Generation (HMAC):**
    The `apiKey` is an HMAC-SHA256 hash of the `clientID` using the **Team Secret** as the key.
    $$apiKey = HMAC-SHA256(TeamSecret, clientID)$$
+
 3. **Token Exchange:**
    The client sends a POST request to `/api/v1/auth/token` with:
 
@@ -34,6 +36,7 @@ The WebSocket connection requires a JWT for authentication. Since the frontends 
 
 4. **JWT Retrieval:**
    The Director verifies the API key and returns a short-lived JWT.
+
 5. **WebSocket Connection:**
    The client connects to the WebSocket endpoint (e.g., via query parameter or header, depending on implementation).
 

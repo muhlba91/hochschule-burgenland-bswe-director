@@ -1,4 +1,0 @@
----
-# Markdown rules.
-default: true
-MD013: false # prose and tables are not wrapped
