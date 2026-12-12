@@ -8,7 +8,7 @@ require (
 	github.com/go-redsync/redsync/v4 v4.18.2
 	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/google/uuid v1.6.0
-	github.com/labstack/echo/v5 v5.4.7
+	github.com/labstack/echo/v5 v5.5.0
 	github.com/redis/go-redis/v9 v9.24.1
 	golang.org/x/time v0.16.0
 )
